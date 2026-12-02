@@ -441,13 +441,13 @@
     "@opentelemetry/api" "^1.9.0"
     "@opentelemetry/otlp-transformer" "^0.223.0"
 
-"@grafana/faro-react@^2.14.0":
-  version "2.14.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-react/-/faro-react-2.14.0.tgz#d1f75ae98ca6f3cc475e937941bdc091d204cbef"
-  integrity sha512-2Iy/tSr8+qp6pioOH9k12/JrAf3z81me4kg+FFkRJTQxJSMIHaZyGZQcrMjgdFLJA6lZCiw9jhQFEvThWBhStA==
+"@grafana/faro-react@^2.15.0":
+  version "2.15.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-react/-/faro-react-2.15.0.tgz#f70e724da158812fca63d00e39ecf6a5f83d223f"
+  integrity sha512-XwHJp8XOAY+XXkeb92/RUc2x1N+4Nd+oomVmYY0Fpyld/c1RRmcKfZ/zIaC+4029KG1pLRoD6WTxBdkEUqZTHw==
   dependencies:
-    "@grafana/faro-web-sdk" "^2.14.0"
-    "@grafana/faro-web-tracing" "^2.14.0"
+    "@grafana/faro-web-sdk" "^2.15.0"
+    "@grafana/faro-web-tracing" "^2.15.0"
     hoist-non-react-statics "^3.3.2"
 
 "@grafana/faro-web-sdk@2.12.1":
@@ -459,7 +459,7 @@
     ua-parser-js "1.0.41"
     web-vitals "^6.0.0"
 
-"@grafana/faro-web-sdk@^2.12.1", "@grafana/faro-web-sdk@^2.14.0", "@grafana/faro-web-sdk@^2.15.0":
+"@grafana/faro-web-sdk@^2.12.1", "@grafana/faro-web-sdk@^2.15.0":
   version "2.15.0"
   resolved "https://registry.yarnpkg.com/@grafana/faro-web-sdk/-/faro-web-sdk-2.15.0.tgz#d484bfbabddf07c6a2f1f68f17eb431c8de51d18"
   integrity sha512-d9xMaHUCoqZ2rwFd6emFxmz7Vdw1fJPhdbEoz4pke2m2eGG8dd6acqQBCA+rPAtVfOI39/GlwGXNR1fhgE1+6w==
@@ -485,7 +485,7 @@
     "@opentelemetry/sdk-trace-web" "^2.0.0"
     "@opentelemetry/semantic-conventions" "^1.32.0"
 
-"@grafana/faro-web-tracing@^2.14.0":
+"@grafana/faro-web-tracing@^2.15.0":
   version "2.15.0"
   resolved "https://registry.yarnpkg.com/@grafana/faro-web-tracing/-/faro-web-tracing-2.15.0.tgz#838af5c4a2aa6560cadf0b3e26db2809896c779e"
   integrity sha512-b2h/6H45Q6+u+BeM6HemA9P5keYYDeS6/Aum3rxXDuVGf/fc1HTKeub0FpR37bKpOEcElF5NHniSmT8zuD9V0Q==
