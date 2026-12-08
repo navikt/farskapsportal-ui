@@ -615,10 +615,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@nais/apm@^0.7.3":
-  version "0.7.3"
-  resolved "https://npm.pkg.github.com/download/@nais/apm/0.7.3/6333b6f8072b937bde0dbfe4e35c6b816e129b3e#6333b6f8072b937bde0dbfe4e35c6b816e129b3e"
-  integrity sha512-HyItw1PNap3checqqVEfxTTb9WcVA93p574/eLhdp3li8uzTJxAbQ/3p+1vd71FbFkqro6VxNsCLiJYwyCUXsw==
+"@nais/apm@^0.7.5":
+  version "0.7.5"
+  resolved "https://npm.pkg.github.com/download/@nais/apm/0.7.5/8428bee9feb78c3f946cfa6f5bcd2530af0594f5#8428bee9feb78c3f946cfa6f5bcd2530af0594f5"
+  integrity sha512-i/0LtKfDJOPlP8EsLIx5VdaLtFRGRBpJcOdLzy3BWeXB0Nfg/7xthZ53ry8HhE6LyIHdhJSmGQi43fDazR7x6Q==
   dependencies:
     "@grafana/faro-web-sdk" "2.12.1"
     "@grafana/faro-web-tracing" "2.12.1"
