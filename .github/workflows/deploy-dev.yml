@@ -50,15 +50,15 @@ jobs:
       - name: Run lint (yarn lint)
         run: yarn lint
 
+      - name: Install server dependencies
+        run: yarn install --production --ignore-scripts --frozen-lockfile
+        working-directory: server
+
       - name: Run tests (yarn test)
         run: yarn test
 
       - name: Build frontend (yarn build)
         run: yarn build
-
-      - name: Install server dependencies
-        run: yarn install --production --ignore-scripts --frozen-lockfile
-        working-directory: server
 
       - uses: nais/docker-build-push@3e42fae6ac1ea2bd479af6e343f711cc0a47f6ef # v1.0.1
         id: docker-push
