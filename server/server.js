@@ -6,6 +6,7 @@ import { validateAccessToken, exchangeToken } from './auth/auth-middleware.js';
 
 const buildPath = '../build';
 const apiUrl = `${process.env.FARSKAPSPORTAL_API_URL}/api/v1/farskapsportal`;
+const MAX_JAVA_INT = 2 ** 31 - 1;
 const app = express();
 const parserErrorStatuses = {
     'charset.unsupported': 415,
@@ -173,17 +174,19 @@ app.put('/api/farskapserklaering/oppdatere', validateAccessToken, async (req, re
 });
 
 app.get('/api/farskapserklaering/:erklaeringId/dokument', validateAccessToken, async (req, res) => {
+    const { erklaeringId } = req.params;
+    if (!/^[1-9][0-9]{0,9}$/.test(erklaeringId) || Number(erklaeringId) > MAX_JAVA_INT) {
+        return res.sendStatus(400);
+    }
+
     try {
         const oboToken = await exchangeToken(req.auth.token);
-        const response = await fetch(
-            `${apiUrl}/farskapserklaering/${req.params.erklaeringId}/dokument`,
-            {
-                method: 'get',
-                headers: {
-                    Authorization: `Bearer ${oboToken}`,
-                },
+        const response = await fetch(`${apiUrl}/farskapserklaering/${erklaeringId}/dokument`, {
+            method: 'get',
+            headers: {
+                Authorization: `Bearer ${oboToken}`,
             },
-        );
+        });
         const buffer = Buffer.from(await response.arrayBuffer());
         res.contentType('application/pdf');
         res.status(response.status).send(buffer);
