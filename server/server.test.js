@@ -62,13 +62,16 @@ test('henter dokumentet når erklærings-ID-en er numerisk', async () => {
     );
 });
 
-test('avviser ikke-numerisk erklærings-ID uten tokenbytte eller API-kall', async () => {
-    const response = await request(`${origin}/api/farskapserklaering/abc/dokument`);
-    await response.body?.cancel();
+test.each(['abc', '0', '2147483648'])(
+    'avviser ugyldig erklærings-ID %s uten tokenbytte eller API-kall',
+    async (erklaeringId) => {
+        const response = await request(`${origin}/api/farskapserklaering/${erklaeringId}/dokument`);
+        await response.body?.cancel();
 
-    expect({
-        status: response.status,
-        tokenbytter: exchangeToken.mock.calls.length,
-        apiKall: fetchUpstream.mock.calls.length,
-    }).toEqual({ status: 400, tokenbytter: 0, apiKall: 0 });
-});
+        expect({
+            status: response.status,
+            tokenbytter: exchangeToken.mock.calls.length,
+            apiKall: fetchUpstream.mock.calls.length,
+        }).toEqual({ status: 400, tokenbytter: 0, apiKall: 0 });
+    },
+);
