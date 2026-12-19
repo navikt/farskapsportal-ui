@@ -27,7 +27,7 @@
     "@navikt/aksel-icons": "^8.24.0",
     "@navikt/ds-css": "^8.24.0",
     "@navikt/ds-react": "^8.24.0",
-    "@navikt/nav-dekoratoren-moduler": "^4.6.0",
+    "@navikt/nav-dekoratoren-moduler": "^5.0.0",
     "date-fns": "^2.30.0",
     "html-react-parser": "^6.1.12",
     "js-cookie": "^3.0.7",
