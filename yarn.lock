@@ -411,7 +411,7 @@
     intl-messageformat "10.7.7"
     tslib "2"
 
-"@grafana/faro-core@^2.12.1", "@grafana/faro-core@^2.15.0":
+"@grafana/faro-core@^2.12.1":
   version "2.15.0"
   resolved "https://registry.yarnpkg.com/@grafana/faro-core/-/faro-core-2.15.0.tgz#6e0e645e84cd3d270080a521daadb7d3beef4ea8"
   integrity sha512-kya8i2FHCKT7oVoh42KY5zUYZmeyPpmAJ5dfAwbv0YYzgakTytPkXD+zYCx17A8LHysQZzl5mz81zsgtDjufUw==
@@ -419,13 +419,21 @@
     "@opentelemetry/api" "^1.9.0"
     "@opentelemetry/otlp-transformer" "^0.223.0"
 
-"@grafana/faro-react@^2.14.0":
-  version "2.14.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-react/-/faro-react-2.14.0.tgz#d1f75ae98ca6f3cc475e937941bdc091d204cbef"
-  integrity sha512-2Iy/tSr8+qp6pioOH9k12/JrAf3z81me4kg+FFkRJTQxJSMIHaZyGZQcrMjgdFLJA6lZCiw9jhQFEvThWBhStA==
+"@grafana/faro-core@^2.18.0":
+  version "2.18.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-core/-/faro-core-2.18.0.tgz#00de8007c97b286e314e224dac9367744846f1a3"
+  integrity sha512-SKoAS+CknZ7fdRLjtG+VMoa9IBZt0cLKNgwvaoIZGoRhCfnmgD4GoQWY0miAmz4GmFUoqOEXL6q8ozA24axuuw==
   dependencies:
-    "@grafana/faro-web-sdk" "^2.14.0"
-    "@grafana/faro-web-tracing" "^2.14.0"
+    "@opentelemetry/api" "^1.9.0"
+    "@opentelemetry/otlp-transformer" "^0.223.0"
+
+"@grafana/faro-react@^2.18.0":
+  version "2.18.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-react/-/faro-react-2.18.0.tgz#0c0d19d702067b4d7b9e82edbb840721d7b79b5e"
+  integrity sha512-FcNAnoI4mQNU/9+hk5Vbrhl5ufQQ3gW4OpOZ/6lqdpNCPNW6+szI1r6fYXoYCyYWKrTA7o1oNpeJBlyWnGn8/w==
+  dependencies:
+    "@grafana/faro-web-sdk" "^2.18.0"
+    "@grafana/faro-web-tracing" "^2.18.0"
     hoist-non-react-statics "^3.3.2"
 
 "@grafana/faro-web-sdk@2.12.1":
@@ -437,13 +445,13 @@
     ua-parser-js "1.0.41"
     web-vitals "^6.0.0"
 
-"@grafana/faro-web-sdk@^2.12.1", "@grafana/faro-web-sdk@^2.14.0", "@grafana/faro-web-sdk@^2.15.0":
-  version "2.15.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-web-sdk/-/faro-web-sdk-2.15.0.tgz#d484bfbabddf07c6a2f1f68f17eb431c8de51d18"
-  integrity sha512-d9xMaHUCoqZ2rwFd6emFxmz7Vdw1fJPhdbEoz4pke2m2eGG8dd6acqQBCA+rPAtVfOI39/GlwGXNR1fhgE1+6w==
+"@grafana/faro-web-sdk@^2.12.1", "@grafana/faro-web-sdk@^2.18.0":
+  version "2.18.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-web-sdk/-/faro-web-sdk-2.18.0.tgz#8f4492faf66dc69caed15af9b77850948a4cfb62"
+  integrity sha512-2quGlviGiq+rdzjqQpkNpVDV0YGj+ghXyNUPfkOHRQri6CAGIhPs/KAVrK1XFuEH9dddze0IDGQOpqtm7JVaEA==
   dependencies:
-    "@grafana/faro-core" "^2.15.0"
-    ua-parser-js "1.0.41"
+    "@grafana/faro-core" "^2.18.0"
+    ua-parser-js "1.0.42"
     web-vitals "^6.0.0"
 
 "@grafana/faro-web-tracing@2.12.1":
@@ -463,12 +471,13 @@
     "@opentelemetry/sdk-trace-web" "^2.0.0"
     "@opentelemetry/semantic-conventions" "^1.32.0"
 
-"@grafana/faro-web-tracing@^2.14.0":
-  version "2.15.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-web-tracing/-/faro-web-tracing-2.15.0.tgz#838af5c4a2aa6560cadf0b3e26db2809896c779e"
-  integrity sha512-b2h/6H45Q6+u+BeM6HemA9P5keYYDeS6/Aum3rxXDuVGf/fc1HTKeub0FpR37bKpOEcElF5NHniSmT8zuD9V0Q==
+"@grafana/faro-web-tracing@^2.18.0":
+  version "2.18.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-web-tracing/-/faro-web-tracing-2.18.0.tgz#311d69a6f699a5500c91e9acada3b58f324ee57c"
+  integrity sha512-axtFVeGtiDVD2GScVu3zxh/DcUEgdY6R/QRmtauIzhz9bxd7Fqzs+V3t/SzbUfBFSiuJ7Q/VJVuCdKqiwQvx9w==
   dependencies:
-    "@grafana/faro-web-sdk" "^2.15.0"
+    "@grafana/faro-core" "^2.18.0"
+    "@grafana/faro-web-sdk" "^2.18.0"
     "@opentelemetry/api" "^1.9.0"
     "@opentelemetry/core" "^2.0.0"
     "@opentelemetry/exporter-trace-otlp-http" "^0.223.0"
@@ -3918,6 +3927,11 @@ ua-parser-js@1.0.41:
   version "1.0.41"
   resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.41.tgz#bd04dc9ec830fcf9e4fad35cf22dcedd2e3b4e9c"
   integrity sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==
+
+ua-parser-js@1.0.42:
+  version "1.0.42"
+  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.42.tgz#ac012c8667a0f2607bc67a5a12621fcd11cabf34"
+  integrity sha512-aJEnHmvqbgJ9BB5LNNApWxdALWqKVLqCJI5hYeDTO63gGhcHbS9dPcn77WoaFE6vkXTX/5P21yuM/G39p3r4Pg==
 
 unbox-primitive@^1.1.0:
   version "1.1.0"
