@@ -411,30 +411,13 @@
     intl-messageformat "10.7.7"
     tslib "2"
 
-"@grafana/faro-core@^2.12.1":
+"@grafana/faro-core@^2.12.1", "@grafana/faro-core@^2.15.0":
   version "2.15.0"
   resolved "https://registry.yarnpkg.com/@grafana/faro-core/-/faro-core-2.15.0.tgz#6e0e645e84cd3d270080a521daadb7d3beef4ea8"
   integrity sha512-kya8i2FHCKT7oVoh42KY5zUYZmeyPpmAJ5dfAwbv0YYzgakTytPkXD+zYCx17A8LHysQZzl5mz81zsgtDjufUw==
   dependencies:
     "@opentelemetry/api" "^1.9.0"
     "@opentelemetry/otlp-transformer" "^0.223.0"
-
-"@grafana/faro-core@^2.18.0":
-  version "2.18.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-core/-/faro-core-2.18.0.tgz#00de8007c97b286e314e224dac9367744846f1a3"
-  integrity sha512-SKoAS+CknZ7fdRLjtG+VMoa9IBZt0cLKNgwvaoIZGoRhCfnmgD4GoQWY0miAmz4GmFUoqOEXL6q8ozA24axuuw==
-  dependencies:
-    "@opentelemetry/api" "^1.9.0"
-    "@opentelemetry/otlp-transformer" "^0.223.0"
-
-"@grafana/faro-react@^2.18.0":
-  version "2.18.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-react/-/faro-react-2.18.0.tgz#0c0d19d702067b4d7b9e82edbb840721d7b79b5e"
-  integrity sha512-FcNAnoI4mQNU/9+hk5Vbrhl5ufQQ3gW4OpOZ/6lqdpNCPNW6+szI1r6fYXoYCyYWKrTA7o1oNpeJBlyWnGn8/w==
-  dependencies:
-    "@grafana/faro-web-sdk" "^2.18.0"
-    "@grafana/faro-web-tracing" "^2.18.0"
-    hoist-non-react-statics "^3.3.2"
 
 "@grafana/faro-web-sdk@2.12.1":
   version "2.12.1"
@@ -445,13 +428,13 @@
     ua-parser-js "1.0.41"
     web-vitals "^6.0.0"
 
-"@grafana/faro-web-sdk@^2.12.1", "@grafana/faro-web-sdk@^2.18.0":
-  version "2.18.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-web-sdk/-/faro-web-sdk-2.18.0.tgz#8f4492faf66dc69caed15af9b77850948a4cfb62"
-  integrity sha512-2quGlviGiq+rdzjqQpkNpVDV0YGj+ghXyNUPfkOHRQri6CAGIhPs/KAVrK1XFuEH9dddze0IDGQOpqtm7JVaEA==
+"@grafana/faro-web-sdk@^2.12.1":
+  version "2.15.0"
+  resolved "https://registry.yarnpkg.com/@grafana/faro-web-sdk/-/faro-web-sdk-2.15.0.tgz#d484bfbabddf07c6a2f1f68f17eb431c8de51d18"
+  integrity sha512-d9xMaHUCoqZ2rwFd6emFxmz7Vdw1fJPhdbEoz4pke2m2eGG8dd6acqQBCA+rPAtVfOI39/GlwGXNR1fhgE1+6w==
   dependencies:
-    "@grafana/faro-core" "^2.18.0"
-    ua-parser-js "1.0.42"
+    "@grafana/faro-core" "^2.15.0"
+    ua-parser-js "1.0.41"
     web-vitals "^6.0.0"
 
 "@grafana/faro-web-tracing@2.12.1":
@@ -467,24 +450,6 @@
     "@opentelemetry/instrumentation-fetch" "^0.222.0"
     "@opentelemetry/instrumentation-xml-http-request" "^0.222.0"
     "@opentelemetry/otlp-transformer" "^0.222.0"
-    "@opentelemetry/resources" "^2.0.0"
-    "@opentelemetry/sdk-trace-web" "^2.0.0"
-    "@opentelemetry/semantic-conventions" "^1.32.0"
-
-"@grafana/faro-web-tracing@^2.18.0":
-  version "2.18.0"
-  resolved "https://registry.yarnpkg.com/@grafana/faro-web-tracing/-/faro-web-tracing-2.18.0.tgz#311d69a6f699a5500c91e9acada3b58f324ee57c"
-  integrity sha512-axtFVeGtiDVD2GScVu3zxh/DcUEgdY6R/QRmtauIzhz9bxd7Fqzs+V3t/SzbUfBFSiuJ7Q/VJVuCdKqiwQvx9w==
-  dependencies:
-    "@grafana/faro-core" "^2.18.0"
-    "@grafana/faro-web-sdk" "^2.18.0"
-    "@opentelemetry/api" "^1.9.0"
-    "@opentelemetry/core" "^2.0.0"
-    "@opentelemetry/exporter-trace-otlp-http" "^0.223.0"
-    "@opentelemetry/instrumentation" "^0.223.0"
-    "@opentelemetry/instrumentation-fetch" "^0.223.0"
-    "@opentelemetry/instrumentation-xml-http-request" "^0.223.0"
-    "@opentelemetry/otlp-transformer" "^0.223.0"
     "@opentelemetry/resources" "^2.0.0"
     "@opentelemetry/sdk-trace-web" "^2.0.0"
     "@opentelemetry/semantic-conventions" "^1.32.0"
@@ -703,15 +668,6 @@
     "@opentelemetry/otlp-transformer" "0.222.0"
     "@opentelemetry/sdk-trace" "2.11.0"
 
-"@opentelemetry/exporter-trace-otlp-http@^0.223.0":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-trace-otlp-http/-/exporter-trace-otlp-http-0.223.2.tgz#a19b67635ed9ffd31b7924145e4f90a6bc46231d"
-  integrity sha512-ERCu66nR7+0x/KzwxI+6GW9m26+u/Ett78yApmB/Oy42AaYJGhJSA0JTyrsFChyKvBQ9Bywo+dPSccYDY48UZQ==
-  dependencies:
-    "@opentelemetry/otlp-exporter-base" "0.223.2"
-    "@opentelemetry/otlp-transformer" "0.223.2"
-    "@opentelemetry/sdk-trace" "2.12.1"
-
 "@opentelemetry/instrumentation-fetch@^0.222.0":
   version "0.222.0"
   resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-fetch/-/instrumentation-fetch-0.222.0.tgz#e28940dd4dff319d173fd9548acfcd4d9a4be645"
@@ -721,16 +677,6 @@
     "@opentelemetry/instrumentation" "0.222.0"
     "@opentelemetry/sdk-trace-web" "2.11.0"
     "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/instrumentation-fetch@^0.223.0":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-fetch/-/instrumentation-fetch-0.223.2.tgz#415dbeb0e5e3d052c1f53068a2cbd6298bdd2d11"
-  integrity sha512-ogh1No4x5GMzLDWN1/4lp9foZVyTNLTT4BOELfALxZnZgMm5J6T5j7afDi6L5bqHxZ5vVwhMHruffeE8pBlD5g==
-  dependencies:
-    "@opentelemetry/core" "2.12.1"
-    "@opentelemetry/instrumentation" "0.223.2"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-    "@opentelemetry/web-common" "0.223.2"
 
 "@opentelemetry/instrumentation-xml-http-request@^0.222.0":
   version "0.222.0"
@@ -742,31 +688,12 @@
     "@opentelemetry/sdk-trace-web" "2.11.0"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/instrumentation-xml-http-request@^0.223.0":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-xml-http-request/-/instrumentation-xml-http-request-0.223.2.tgz#68c11595cc18ad21dccca3b10850847471c34dc0"
-  integrity sha512-biAlRPBJFdcPSYkUK0OXZcBr9fa8cXSg/9hCT7W/OrnuOG5X15Gn6gMgvqkvVSyb8s1CJYgOWIZk1TNDCADivw==
-  dependencies:
-    "@opentelemetry/core" "2.12.1"
-    "@opentelemetry/instrumentation" "0.223.2"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-    "@opentelemetry/web-common" "0.223.2"
-
 "@opentelemetry/instrumentation@0.222.0", "@opentelemetry/instrumentation@^0.222.0":
   version "0.222.0"
   resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation/-/instrumentation-0.222.0.tgz#a463a615c77e84615438c9a0f76390d179f4221a"
   integrity sha512-fhbRDuAgzPKpq1k5+hX3uS+3QAYNca0on0Ngot/R8dDsQtuFaADeZnG2uSgxABuvcI7S2phAaRhbct9jieeKZw==
   dependencies:
     "@opentelemetry/api-logs" "0.222.0"
-    import-in-the-middle "^3.0.0"
-    require-in-the-middle "^8.0.0"
-
-"@opentelemetry/instrumentation@0.223.2", "@opentelemetry/instrumentation@^0.223.0":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation/-/instrumentation-0.223.2.tgz#3366134a15a3b51a0bc62a08e1a407d16ced7dc3"
-  integrity sha512-2tRpOgQ91+wC2/h6IDt+dsQNuUlfUR+CVwABceAEtiWtON9JumZR6YQcYCsisNRTX942TnCjPDuBI0xxGgVLHQ==
-  dependencies:
-    "@opentelemetry/api-logs" "0.223.2"
     import-in-the-middle "^3.0.0"
     require-in-the-middle "^8.0.0"
 
@@ -777,14 +704,6 @@
   dependencies:
     "@opentelemetry/core" "2.11.0"
     "@opentelemetry/otlp-transformer" "0.222.0"
-
-"@opentelemetry/otlp-exporter-base@0.223.2":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/otlp-exporter-base/-/otlp-exporter-base-0.223.2.tgz#6d95292d880a9ca717914e7bdf45acc70af476db"
-  integrity sha512-xiDR0ECXojG2zq5ZK2gnjP7FeHM0aLSfDVlpokbViY2BcgEySnbvazb/li8Ddd6XnUrt2g3kVVg5PFkvWYpFGw==
-  dependencies:
-    "@opentelemetry/core" "2.12.1"
-    "@opentelemetry/otlp-transformer" "0.223.2"
 
 "@opentelemetry/otlp-transformer@0.222.0", "@opentelemetry/otlp-transformer@^0.222.0":
   version "0.222.0"
@@ -798,7 +717,7 @@
     "@opentelemetry/sdk-metrics" "2.11.0"
     "@opentelemetry/sdk-trace" "2.11.0"
 
-"@opentelemetry/otlp-transformer@0.223.2", "@opentelemetry/otlp-transformer@^0.223.0":
+"@opentelemetry/otlp-transformer@^0.223.0":
   version "0.223.2"
   resolved "https://registry.yarnpkg.com/@opentelemetry/otlp-transformer/-/otlp-transformer-0.223.2.tgz#dbe9d474be6062d65c5eaa61f679727a05574a70"
   integrity sha512-EQcjay0lf1HDW0ykqOSakUpxpYyaV3URhWPhcFQCu19Dp5hYt8K44TOGp3ZAphZNQDBpRqLqMO8hkVyME54oXg==
@@ -927,14 +846,6 @@
   version "1.41.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/semantic-conventions/-/semantic-conventions-1.41.1.tgz#b04e7151c5913a7a006d4f465479da75efb98a7a"
   integrity sha512-/UhIkaZgPutTFmQ7RnIJGgDXZmtEJ7Dvi86xNTFWcnRxVRNk/aotsqDJYeEvDP+FSMB2SdW+pQzNMcWP0rwuNA==
-
-"@opentelemetry/web-common@0.223.2":
-  version "0.223.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/web-common/-/web-common-0.223.2.tgz#ec3d835a64a688e1e91ccccc3f40ea32ea4700d2"
-  integrity sha512-Wrz50L1/PTb9EZ76N6sBaMF+sp1gv/4zDd1nP7CgEVOnZtovpc1SI9OAkjpdHdx7QY7tKKuCEEcf2QV31F3D+Q==
-  dependencies:
-    "@opentelemetry/core" "2.12.1"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
 
 "@oxc-project/types@0.163.0", "@oxc-project/types@=0.163.0":
   version "0.163.0"
@@ -2475,7 +2386,7 @@ hermes-parser@^0.25.1:
   dependencies:
     hermes-estree "0.25.1"
 
-hoist-non-react-statics@3, hoist-non-react-statics@^3.3.0, hoist-non-react-statics@^3.3.2:
+hoist-non-react-statics@3, hoist-non-react-statics@^3.3.0:
   version "3.3.2"
   resolved "https://registry.yarnpkg.com/hoist-non-react-statics/-/hoist-non-react-statics-3.3.2.tgz#ece0acaf71d62c2969c2ec59feff42a4b1a85b45"
   integrity sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==
@@ -3927,11 +3838,6 @@ ua-parser-js@1.0.41:
   version "1.0.41"
   resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.41.tgz#bd04dc9ec830fcf9e4fad35cf22dcedd2e3b4e9c"
   integrity sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==
-
-ua-parser-js@1.0.42:
-  version "1.0.42"
-  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.42.tgz#ac012c8667a0f2607bc67a5a12621fcd11cabf34"
-  integrity sha512-aJEnHmvqbgJ9BB5LNNApWxdALWqKVLqCJI5hYeDTO63gGhcHbS9dPcn77WoaFE6vkXTX/5P21yuM/G39p3r4Pg==
 
 unbox-primitive@^1.1.0:
   version "1.1.0"
