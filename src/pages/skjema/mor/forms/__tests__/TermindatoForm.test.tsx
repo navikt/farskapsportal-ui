@@ -84,7 +84,7 @@ test('should accept a due date close to the latest allowed date', async () => {
     fireEvent.click(screen.getByText(submitButtonLabel));
 
     await waitFor(() => {
-        expect(onSubmit).toHaveBeenCalledWith({ termindato });
+        expect(onSubmit).toHaveBeenCalledWith({ termindato }, expect.anything());
     });
 });
 
@@ -116,7 +116,7 @@ test('should accept a due date at the earliest allowed date', async () => {
     fireEvent.click(screen.getByText(submitButtonLabel));
 
     await waitFor(() => {
-        expect(onSubmit).toHaveBeenCalledWith({ termindato });
+        expect(onSubmit).toHaveBeenCalledWith({ termindato }, expect.anything());
     });
 });
 
