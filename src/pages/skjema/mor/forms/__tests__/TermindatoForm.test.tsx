@@ -79,13 +79,7 @@ test('should accept a due date close to the latest allowed date', async () => {
     const onSubmit = vi.fn();
     const termindato = getNDaysInTheFuture(DAYS_IN_EIGHTEEN_WEEKS_PLUS_3 - 2);
 
-    render(
-        <TermindatoForm
-            {...defaultProps}
-            defaultTermindato={termindato}
-            onSubmit={onSubmit}
-        />,
-    );
+    render(<TermindatoForm {...defaultProps} defaultTermindato={termindato} onSubmit={onSubmit} />);
 
     fireEvent.click(screen.getByText(submitButtonLabel));
 
@@ -117,13 +111,7 @@ test('should accept a due date at the earliest allowed date', async () => {
     const onSubmit = vi.fn();
     const termindato = getNDaysInThePast(DAYS_IN_THREE_WEEKS);
 
-    render(
-        <TermindatoForm
-            {...defaultProps}
-            defaultTermindato={termindato}
-            onSubmit={onSubmit}
-        />,
-    );
+    render(<TermindatoForm {...defaultProps} defaultTermindato={termindato} onSubmit={onSubmit} />);
 
     fireEvent.click(screen.getByText(submitButtonLabel));
 
