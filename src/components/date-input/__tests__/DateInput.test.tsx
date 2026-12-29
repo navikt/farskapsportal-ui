@@ -31,8 +31,7 @@ test('should convert a typed date to ISO format', () => {
 });
 
 test('should preserve the selected date across the Oslo daylight-saving transition', async () => {
-    const originalTimeZone = process.env.TZ;
-    process.env.TZ = 'Europe/Oslo';
+    vi.stubEnv('TZ', 'Europe/Oslo');
 
     try {
         expect(new Date(2026, 2, 28, 12).getTimezoneOffset()).toBe(-60);
@@ -73,10 +72,6 @@ test('should preserve the selected date across the Oslo daylight-saving transiti
             (await screen.findByRole('button', { name: /29$/ })).getAttribute('aria-pressed'),
         ).toBe('true');
     } finally {
-        if (originalTimeZone === undefined) {
-            delete process.env.TZ;
-        } else {
-            process.env.TZ = originalTimeZone;
-        }
+        vi.unstubAllEnvs();
     }
 });

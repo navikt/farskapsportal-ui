@@ -2,8 +2,7 @@ import { expect, test, vi } from 'vitest';
 import { getNDaysInTheFuture } from '../date';
 
 test('should preserve the local date when adding a day across the Oslo spring DST transition', () => {
-    const originalTimeZone = process.env.TZ;
-    process.env.TZ = 'Europe/Oslo';
+    vi.stubEnv('TZ', 'Europe/Oslo');
 
     try {
         expect(new Date(2026, 2, 28, 12).getTimezoneOffset()).toBe(-60);
@@ -16,10 +15,6 @@ test('should preserve the local date when adding a day across the Oslo spring DS
     } finally {
         vi.useRealTimers();
 
-        if (originalTimeZone === undefined) {
-            delete process.env.TZ;
-        } else {
-            process.env.TZ = originalTimeZone;
-        }
+        vi.unstubAllEnvs();
     }
 });
